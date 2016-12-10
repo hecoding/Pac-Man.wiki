@@ -4,7 +4,7 @@ Conseguir que gane
 
 # Pac-Man
 
-[ ] \Huida v2
+[ ] Huida v2
 Implementar un método de huida separado para que no nos lo "copien" los fantasmas cuanto Pacman se come una powerpill
 
 Primero, emplear un método equivalente a la versión 1 que calculé una dirección por la que huir al fantasma más cercano. Si esa dirección está bloqueada se realizará una comprobación
