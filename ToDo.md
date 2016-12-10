@@ -1,1 +1,1 @@
-- [ ] Arreglar función de huida
+- [ ] Arreglar función de huida (en curso)
