@@ -1,0 +1,1 @@
+- [ ] Arreglar función de huida
