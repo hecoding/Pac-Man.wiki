@@ -1,1 +1,4 @@
-- [ ] Arreglar función de huida (en curso)
+- [X] Arreglar función de huida (en curso)
+- [ ] Patrón adapter para fitness
+- [ ] meter controlador pacman y ghosts por parámetro en customExecutor (como en Executor)
+- [ ] grammaticalAdapter limpiar código y matar multidoubles
