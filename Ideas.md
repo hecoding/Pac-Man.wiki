@@ -13,6 +13,11 @@ Primero, emplear un método equivalente a la versión 1 que calculé una direcci
 1. Si solo hay una dirección no opuesta a la calculada, tomarla.
 2. En otro caso, decidir por cual de las dos direcciones perpendiculares huir en función a las direcciones de huida de los fantasmas por orden de cercanía. Si todo falla, random.
 
-## Enum
+## Alphabet Enum
+Emplear una lista de enumerados calculados a partir de un string, que evita tener que parsear el fenotipo en cada movimiento, así como el uso de if/else con bloques (es decir, con número de aviones variable).
 
-Pendiente
+Emplear dicho nuevo tipo de enumerado para evitar realizar un parseo del fenotipo durante la ejecución. Dicho enum contendrá dos categorias:
+
+1. Acciones: Al ejecutar su método run calcularán el próximo movimiento (a partir de una función única en su interior) así como un índice (constante) con el siguiente enumerado de la lista a leer
+
+2. Condicionales: Al ejecutarse, evaluarán una función única en su interior. Después, ejecutará el método run del índice apropiado: indexTaken o indexNotTaken, es decir, true o falsedad.
