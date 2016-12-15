@@ -12,3 +12,7 @@ Primero, emplear un método equivalente a la versión 1 que calculé una direcci
 
 1. Si solo hay una dirección no opuesta a la calculada, tomarla.
 2. En otro caso, decidir por cual de las dos direcciones perpendiculares huir en función a las direcciones de huida de los fantasmas por orden de cercanía. Si todo falla, random.
+
+## Enum
+
+Pendiente
