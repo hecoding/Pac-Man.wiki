@@ -9,6 +9,6 @@
 
 #2. Bugs descubiertos por la IA
 
-| Fenotipo         |    Puntos |                     Commit |
-|:---------------- |----------:|---------------------------:|
-| E?PH             |      9000 |   [7b897cf](goo.gl/ukIObH) |
+| Nombre           | Fenotipo         |    Puntos |                     Commit |
+|:---------------- |:---------------- |----------:|---------------------------:|
+| RevEx            | E?PH             |      3000 |   [7b897cf](goo.gl/ukIObH) |
