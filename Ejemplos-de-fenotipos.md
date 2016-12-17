@@ -1,6 +1,14 @@
-1. [15/12/2016](https://github.com/hecoding/Pac-Man/commit/94a94e09be5ebdefa9ca0bc8cfba6f5ed31c0188)
+#1. Ejemplos de fenotipos
 
-| Fenotipo         |    Puntos |
-|:---------------- |----------:|
-| C?P?PCH          |      6580 |
-| ?B?PC?BHCHC      |      9000 |
+| Fenotipo         |    Puntos |                     Commit |
+|:---------------- |----------:|---------------------------:|
+| C?P?PCH          |      6580 |   [94a94e0](goo.gl/R7QXYq) |
+| ?B?PC?BHCHC      |      9000 |   [94a94e0](goo.gl/R7QXYq) |
+
+***
+
+#2. Bugs descubiertos por la IA
+
+| Fenotipo         |    Puntos |                     Commit |
+|:---------------- |----------:|---------------------------:|
+| E?PH             |      9000 |   [7b897cf](goo.gl/ukIObH) |
