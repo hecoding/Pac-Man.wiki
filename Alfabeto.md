@@ -1,5 +1,5 @@
 | Char | Comportamiento |
-|:---- |---------------:|
+|:----:|:---------------|
 | P    | Condicional fantasma no comible cerca |
 | B    | Condicional fantasma comible cerca|
 | H    | Huir |
