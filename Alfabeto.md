@@ -1,9 +1,9 @@
-| Char | Comportamiento |
-|:----:|:---------------|
-| P    | Condicional fantasma no comible cerca |
-| B    | Condicional fantasma comible cerca|
-| H    | Huir |
-| E    | Comer pill |
-| W    | Comer powerpill |
-| F    | Comer fantasma |
+| Char | Accion | Comportamiento |
+|:----:|:----------------:|:---------------|
+| P    |:x:               | Condicional fantasma no comible cerca |
+| B    |:x:               | Condicional fantasma comible cerca|
+| H    |:heavy_check_mark:| Huir |
+| E    |:heavy_check_mark:| Comer pill |
+| W    |:heavy_check_mark:| Comer powerpill |
+| F    |:heavy_check_mark:| Comer fantasma |
 
