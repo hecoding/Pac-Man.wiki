@@ -106,3 +106,21 @@ dic 21, 2016 4:33:18 AM jeco.core.algorithm.moge.PacmanGrammaticalEvolution main
 INFORMACIÓN: Phenotype = (?PHE)
 460.423081176
 ```
+# 7
+```
+mutationProb = 0.02;
+crossProb = 0.6;
+tamPob = 200;
+numIteraciones = 200;
+iteracionesPorIndividuo = 20;
+fitnessFunc = new NaiveFitness();
+```
+```
+dic 21, 2016 4:56:47 AM jeco.core.algorithm.moge.PacmanGrammaticalEvolution main
+INFORMACIÓN: Fitness =  92682.5
+dic 21, 2016 4:56:47 AM jeco.core.algorithm.moge.PacmanGrammaticalEvolution main
+INFORMACIÓN: Average points = 7317.5
+dic 21, 2016 4:56:47 AM jeco.core.algorithm.moge.PacmanGrammaticalEvolution main
+INFORMACIÓN: Phenotype = (?PHEHE?BE)
+1123.727181646
+```
