@@ -27,9 +27,9 @@ Emplear dicho nuevo tipo de enumerado para evitar realizar un parseo del fenotip
 **1. Reactiva**
 
 ```EBNF
-<EXPR>::= IF | ELSIF | COND BLOCK
+<EXPR>::= IF ELSIF ELSE 
 <IF>::= COND BLOCK
-<ELSIF>::= COND BLOCK ELSIF | ELSIF 
+<ELSIF>::= COND BLOCK ELSIF | ELSIF | COND BLOCK 
 <ELSE>::= BLOCK | 0
 <BLOCK>::= ¿ACCION B? | ACCION | EXPR
 <COND>::= CONDICIONAL | CONDICIONAL && CONDICIONAL | CONDICIONAL || CONDICIONAL | !CONDICIONAL
@@ -39,9 +39,9 @@ Emplear dicho nuevo tipo de enumerado para evitar realizar un parseo del fenotip
 
 ```EBNF
 <BLOCK>::= ACCION B | ACCION | EXPR | WHILE
-<EXPR>::= IF | ELSIF | COND BLOCK
+<EXPR>::= IF ELSIF ELSE
 <IF>::= COND BLOCK
-<ELSIF>::= COND BLOCK ELSIF | ELSIF 
+<ELSIF>::= COND BLOCK ELSIF | ELSIF | COND BLOCK 
 <ELSE>::= BLOCK | 0
 <COND>::= CONDICIONAL | CONDICIONAL && CONDICIONAL | CONDICIONAL || CONDICIONAL | !CONDICIONAL
 <WHILE>::= COND BLOQUE
