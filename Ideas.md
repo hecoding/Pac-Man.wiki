@@ -24,7 +24,7 @@ Emplear dicho nuevo tipo de enumerado para evitar realizar un parseo del fenotip
 
 ## Prototipos de Gramatica
 
-1. Reactiva
+**1. Reactiva**
 
 ```EBNF
 <EXPR>::= IF | ELSIF | COND BLOCK
@@ -35,7 +35,7 @@ Emplear dicho nuevo tipo de enumerado para evitar realizar un parseo del fenotip
 <COND>::= CONDICIONAL | CONDICIONAL && CONDICIONAL | CONDICIONAL || CONDICIONAL | !CONDICIONAL
 ```
 
-2. Con bucles
+**2. Con bucles**
 
 ```EBNF
 <BLOCK>::= ACCION B | ACCION | EXPR | WHILE
