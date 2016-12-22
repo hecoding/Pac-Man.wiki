@@ -36,3 +36,13 @@ Emplear dicho nuevo tipo de enumerado para evitar realizar un parseo del fenotip
 ```
 
 2. Con bucles
+
+```EBNF
+<BLOCK>::= ACCION B | ACCION | EXPR | WHILE
+<EXPR>::= IF | ELSIF | COND BLOCK
+<IF>::= COND BLOCK
+<ELSIF>::= COND BLOCK ELSIF | ELSIF 
+<ELSE>::= BLOCK | 0
+<COND>::= CONDICIONAL | CONDICIONAL && CONDICIONAL | CONDICIONAL || CONDICIONAL | !CONDICIONAL
+<WHILE>::= COND BLOQUE
+```
