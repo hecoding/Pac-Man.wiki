@@ -21,10 +21,15 @@
 ```
 
 #### 2. Gud
-Los `<` y `>` indican no terminales.
+Los `<` y `>` indican no terminales.  
+`expression` todo lo que devuelve un valor.  
+`action` todo lo que no devuelve un valor.  
+`statement` todo, no necesariamente tiene que devolver un valor.
 ```EBNF
 ...
 selection-statement :== if(condition){statement} | if(condition){statement}else{statement}
+statement :== expression | action
+expression :== numberfunc | booleanfunc
 <action> :== todas las funciones de la api que devuelven void
 <condition> ::= <booleanfunc> | !<booleanfunc> | <booleanfunc> <booleanoperator> <booleanfunc> | <numberfunc> <numberoperator> <number> | <condition> <booleanoperator> <condition>
 <booleanoperator> ::= && | ||
