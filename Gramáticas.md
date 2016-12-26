@@ -1,4 +1,3 @@
-Los '<' y '>' de las reglas son opcionales, los ponemos para distinguirlas de las funciones de PacMan.
 ## Prototipos de Gramatica
 #### 1. Reactiva
 ```EBNF
@@ -22,9 +21,11 @@ Los '<' y '>' de las reglas son opcionales, los ponemos para distinguirlas de la
 ```
 
 #### 2. Gud
+Los `<` y `>` indican no terminales.
 ```EBNF
-if ::= if(condition){expr}
-ifelse ::= if(condition){expr}else{expr}
+...
+selection-statement :== if(condition){statement} | if(condition){statement}else{statement}
+<action> :== todas las funciones de la api que devuelven void
 <condition> ::= <booleanfunc> | !<booleanfunc> | <booleanfunc> <booleanoperator> <booleanfunc> | <numberfunc> <numberoperator> <number> | <condition> <booleanoperator> <condition>
 <booleanoperator> ::= && | ||
 <booleanfunc> ::= todas las funciones de la api que devuelven booleano
