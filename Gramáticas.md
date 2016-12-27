@@ -69,3 +69,4 @@ http://scg.unibe.ch/archive/masters/DeZa09a.pdf
 https://gist.github.com/rns/85c6d18fb62065ae1617#file-ambiguous  
 https://cran.r-project.org/web/packages/gramEvol/vignettes/ge-intro.pdf  
 http://stackoverflow.com/questions/14013792/how-to-implement-backus-naur-form-in-python  
+http://stackoverflow.com/questions/4728073/what-is-the-difference-between-an-expression-and-a-statement-in-python  
