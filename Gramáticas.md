@@ -61,7 +61,7 @@ Un `statement` es todo, no necesariamente tiene que devolver un valor.
           | <nonzero-digit>
 <nonzero-digit> ::= 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 ```
-Esta gramática deja que las condiciones sean de largas cuanto quiera, pero no así los statements (el código), en el que sólo se puede ejecutar una función a la vez. (si hace falta lo cambiamos, es añadir a `<statement>` un `| <statement>`).
+Esta gramática deja que las condiciones sean de largas cuanto quiera, pero no así los statements (el código), en el que sólo se puede ejecutar una función a la vez. (si hace falta lo cambiamos, es añadir a `<statement>` un `| <statement>`) (tampoco tiene bucles, sólo ifs).
 ##### Referencias
 https://cs.wmich.edu/~gupta/teaching/cs4850/sumII06/The%20syntax%20of%20C%20in%20Backus-Naur%20form.htm  
 https://www.cs.uaf.edu/2013/spring/cs331/lectures/lec-2013_01_30-bnf.html  
