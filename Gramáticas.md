@@ -54,7 +54,8 @@ Un `statement` es todo, no necesariamente tiene que devolver un valor.
                     | >=
 <number> ::= 0
            | <nonzero-digit><digit-sequence>
-<digit-sequence> ::= <digit>
+<digit-sequence> ::= ''
+                   | <digit>
                    | <number><digit>
 <digit> ::= 0
           | <nonzero-digit>
