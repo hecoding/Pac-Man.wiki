@@ -20,7 +20,7 @@
 <WHILE>::= COND BLOQUE
 ```
 
-#### 2. La gramática de la que se forjan los sueños
+#### 3. La gramática de la que se forjan los sueños
 Los `<` y `>` indican no terminales.  
 Una `expression` es todo lo que devuelve un valor.  
 Una `action` es todo lo que no devuelve un valor.  
