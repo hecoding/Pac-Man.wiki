@@ -45,7 +45,7 @@ Un `statement` es la unión, no necesariamente tiene que devolver un valor.
 <boolean-func> ::= todas las funciones de la API que devuelven booleano
 <boolean-operator> ::= &&
                      | ||
-<number-func> :== todas las funciones de la API que devuelven número (int o double)
+<number-func> ::= todas las funciones de la API que devuelven número (int o double)
 <number-operator> ::= ==
                     | !=
                     | <
