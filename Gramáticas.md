@@ -25,7 +25,7 @@ Los `<` y `>` indican no terminales.
 Una `expression` es todo lo que devuelve un valor.  
 Una `action` es todo lo que no devuelve un valor.  
 Un `statement` es todo, no necesariamente tiene que devolver un valor.  
-**Checkear que no sea ambigua**
+**Checkear que no sea ambigua y que sea reactiva**
 ```ebnf
 <grammar> ::= <statement>
             | <selection-statement>
