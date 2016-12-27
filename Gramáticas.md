@@ -56,12 +56,13 @@ Un `statement` es la unión, no necesariamente tiene que devolver un valor.
            | <nonzero-digit><digit-sequence>
 <digit-sequence> ::= ''
                    | <digit>
-                   | <number><digit>
+                   | <digit><digit-sequence>
 <digit> ::= 0
           | <nonzero-digit>
 <nonzero-digit> ::= 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 ```
-Esta gramática deja que las condiciones sean de largas cuanto quiera, pero no así los statements (el código), en el que sólo se puede ejecutar una función a la vez (si hace falta lo cambiamos, es añadir a `<statement>` un `| <statement>`). (La gramática tampoco tiene bucles, sólo ifs).
+Esta gramática deja que las condiciones sean de largas cuanto quiera, pero no así el cuerpo de los ifs (`statement`), en el que sólo se puede ejecutar una función a la vez (si hace falta lo cambiamos, es añadir a `<statement>` un `| <statement>`). (La gramática tampoco tiene bucles, sólo ifs).  
+Estamos pensando en dejar una sola condición en los ifs y que no se puedan encadenar, pero que en el cuerpo se puedan anidar más ifs.
 ##### Referencias
 https://cs.wmich.edu/~gupta/teaching/cs4850/sumII06/The%20syntax%20of%20C%20in%20Backus-Naur%20form.htm  
 https://www.cs.uaf.edu/2013/spring/cs331/lectures/lec-2013_01_30-bnf.html  
