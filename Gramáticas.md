@@ -20,22 +20,50 @@
 <WHILE>::= COND BLOQUE
 ```
 
-#### 2. Gud
+#### 2. La gramática de la que se forjan los sueños
 Los `<` y `>` indican no terminales.  
-`expression` todo lo que devuelve un valor.  
-`action` todo lo que no devuelve un valor.  
-`statement` todo, no necesariamente tiene que devolver un valor.
-```EBNF
-...
-selection-statement :== if(condition){statement} | if(condition){statement}else{statement}
-statement :== expression | action
-expression :== numberfunc | booleanfunc
-<action> :== todas las funciones de la api que devuelven void
-<condition> ::= <booleanfunc> | !<booleanfunc> | <booleanfunc> <booleanoperator> <booleanfunc> | <numberfunc> <numberoperator> <number> | <condition> <booleanoperator> <condition>
-<booleanoperator> ::= && | ||
-<booleanfunc> ::= todas las funciones de la api que devuelven booleano
-<numberoperator> ::= == | != | < | > | <= | >=
-<numberfunc> :== todas las funciones de la api que devuelven número (int o double)
-<number> ::= <digit> | <number><digit>
-<digit> ::= 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
+Una `expression` es todo lo que devuelve un valor.  
+Una `action` es todo lo que no devuelve un valor.  
+Un `statement` es todo, no necesariamente tiene que devolver un valor.  
+**Checkear que no sea ambigua**
+```ebnf
+<grammar> ::= <statement>
+            | <selection-statement>
+            | <grammar>
+<selection-statement> ::= if( <condition> ){ <statement> }
+                        | if( <condition> ){ <statement> } else { <statement> }
+<statement> ::= <expression>
+              | <action>
+<expression> ::= <number-func>
+               | <boolean-func>
+<action> ::= todas las funciones de la API que devuelven void
+<condition> ::= <boolean-func>
+              | !<boolean-func>
+              | <boolean-func> <boolean-operator> <boolean-func>
+              | <number-func> <number-operator> <number>
+              | <condition> <boolean-operator> <condition>
+<boolean-func> ::= todas las funciones de la API que devuelven booleano
+<boolean-operator> ::= &&
+                     | ||
+<number-func> :== todas las funciones de la API que devuelven número (int o double)
+<number-operator> ::= ==
+                    | !=
+                    | <
+                    | >
+                    | <=
+                    | >=
+<number> ::= 0
+           | <nonzero-digit><digit-sequence>
+<digit-sequence> ::= <digit>
+                   | <number><digit>
+<digit> ::= 0
+          | <nonzero-digit>
+<nonzero-digit> ::= 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 ```
+Esta gramática deja que las condiciones sean de largas cuanto quiera, pero no así el código, en el que sólo se puede ejecutar una función en vez de una detrás de otra. (si nos hace falta lo cambiamos).
+##### Referencias
+https://cs.wmich.edu/~gupta/teaching/cs4850/sumII06/The%20syntax%20of%20C%20in%20Backus-Naur%20form.htm  
+https://www.cs.uaf.edu/2013/spring/cs331/lectures/lec-2013_01_30-bnf.html  
+http://scg.unibe.ch/archive/masters/DeZa09a.pdf  
+https://gist.github.com/rns/85c6d18fb62065ae1617#file-ambiguous  
+http://stackoverflow.com/questions/14013792/how-to-implement-backus-naur-form-in-python  
