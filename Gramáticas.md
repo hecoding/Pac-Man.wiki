@@ -22,9 +22,9 @@
 
 #### 3. La gramática de la que se forjan los sueños
 Los `<` y `>` indican no terminales.  
-Una `expression` es todo lo que devuelve un valor.  
-Una `action` es todo lo que no devuelve un valor.  
-Un `statement` es todo, no necesariamente tiene que devolver un valor.  
+Una `expression` es una función que devuelve un valor.  
+Una `action` es una función que no devuelve un valor (void).  
+Un `statement` es la unión, no necesariamente tiene que devolver un valor.  
 **Checkear que no sea ambigua y que sea reactiva**
 ```ebnf
 <grammar> ::= <statement>
