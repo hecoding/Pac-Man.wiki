@@ -21,19 +21,20 @@
 ```
 
 #### 3. La gramática de la que se forjan los sueños
+Una gramática reactiva, no ambigua, con ifs pero sin bucles.  
 Los `<` y `>` indican no terminales.  
 Una `expression` es una función que devuelve un valor.  
 Una `action` es una función que no devuelve un valor (void).  
-Un `statement` es la unión, no necesariamente tiene que devolver un valor.  
-**Checkear que no sea ambigua y que sea reactiva**
+Un `statement` es la unión, no necesariamente tiene que devolver un valor.
 ```ebnf
 <grammar> ::= <statement>
-            | <selection-statement>
             | <grammar>
 <selection-statement> ::= if( <condition> ){ <statement> }
                         | if( <condition> ){ <statement> } else { <statement> }
-<statement> ::= <expression>
+<statement> ::= <terminal-func>
               | <action>
+              | <selection-statement>
+<terminal-func> ::= todas las funciones de la API que devuelven MOVE
 <expression> ::= <number-func>
                | <boolean-func>
 <action> ::= todas las funciones de la API que devuelven void
@@ -41,7 +42,6 @@ Un `statement` es la unión, no necesariamente tiene que devolver un valor.
               | !<boolean-func>
               | <boolean-func> <boolean-operator> <boolean-func>
               | <number-func> <number-operator> <number>
-              | <condition> <boolean-operator> <condition>
 <boolean-func> ::= todas las funciones de la API que devuelven booleano
 <boolean-operator> ::= &&
                      | ||
@@ -61,8 +61,6 @@ Un `statement` es la unión, no necesariamente tiene que devolver un valor.
           | <nonzero-digit>
 <nonzero-digit> ::= 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 ```
-Esta gramática deja que las condiciones sean de largas cuanto quiera, pero no así el cuerpo de los ifs (`statement`), en el que sólo se puede ejecutar una función a la vez (si hace falta lo cambiamos, es añadir a `<statement>` un `| <statement>`). (La gramática tampoco tiene bucles, sólo ifs).  
-Estamos pensando en dejar una sola condición en los ifs y que no se puedan encadenar, pero que en el cuerpo se puedan anidar más ifs.
 ##### Referencias
 https://cs.wmich.edu/~gupta/teaching/cs4850/sumII06/The%20syntax%20of%20C%20in%20Backus-Naur%20form.htm  
 https://www.cs.uaf.edu/2013/spring/cs331/lectures/lec-2013_01_30-bnf.html  
