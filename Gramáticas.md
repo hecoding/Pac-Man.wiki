@@ -27,8 +27,7 @@ Una `expression` es una función que devuelve un valor.
 Una `action` es una función que no devuelve un valor (void).  
 Un `statement` es la unión, no necesariamente tiene que devolver un valor.
 ```ebnf
-<grammar> ::= <statement>
-            | <grammar>
+<grammar> ::= <selection-statement>
 <selection-statement> ::= if( <condition> ){ <statement> }
                         | if( <condition> ){ <statement> } else { <statement> }
 <statement> ::= <terminal-func>
