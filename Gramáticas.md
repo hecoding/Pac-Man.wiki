@@ -54,6 +54,10 @@ Un `statement` es o una función que devuelve un movimiento o un if.
           | <nonzero-digit>
 <nonzero-digit> ::= 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 ```
+##### Dudas
+* Quitamos el not en los operadores?
+* Quitamos `<boolean-func> <boolean-operator> <boolean-func>`?
+
 ##### Referencias
 https://cs.wmich.edu/~gupta/teaching/cs4850/sumII06/The%20syntax%20of%20C%20in%20Backus-Naur%20form.htm  
 https://www.cs.uaf.edu/2013/spring/cs331/lectures/lec-2013_01_30-bnf.html  
