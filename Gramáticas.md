@@ -23,20 +23,14 @@
 #### 3. La gramática de la que se forjan los sueños
 Una gramática reactiva, no ambigua, con ifs pero sin bucles.  
 Los `<` y `>` indican no terminales.  
-Una `expression` es una función que devuelve un valor.  
-Una `action` es una función que no devuelve un valor (void).  
-Un `statement` es la unión, no necesariamente tiene que devolver un valor.
+Un `statement` es o una función que devuelve un movimiento o un if.
 ```ebnf
 <grammar> ::= <selection-statement>
 <selection-statement> ::= if( <condition> ){ <statement> }
                         | if( <condition> ){ <statement> } else { <statement> }
 <statement> ::= <terminal-func>
-              | <action>
               | <selection-statement>
 <terminal-func> ::= todas las funciones de la API que devuelven MOVE
-<expression> ::= <number-func>
-               | <boolean-func>
-<action> ::= todas las funciones de la API que devuelven void
 <condition> ::= <boolean-func>
               | !<boolean-func>
               | <boolean-func> <boolean-operator> <boolean-func>
