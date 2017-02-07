@@ -4,3 +4,8 @@ Para hacer funcionar la GUI adecuadamente necesitábamos que el algoritmo nos av
 Esta clase llamada `AlgObservable` se crea junto a su complementaria `AlgObserver` dentro del paquete `observer` en `jeco.core.util`.
 
 Después modificamos la clase `GrammaticalEvolution` (`jeco.core.algorithm.moge`) para hacer uso de ello en la función `execute()`.
+
+## GrammaticalEvolution (`jeco.core.algorithm.moge`)
+Para sacar gráficas de la evolución del fitness del algoritmo necesitábamos que éste fuera guardando estadísticas de la población según las iteraciones.
+
+Modificado execute para recoger mejor, peor y media del fitness de la población, y añadido tres arraylists donde se guardan estos datos.
