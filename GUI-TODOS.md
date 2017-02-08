@@ -1,0 +1,9 @@
+- [ ] autoplay
+- [ ] botón parar entrenamiento
+- [ ] botón correr entrenado (sale al quitar el de parar. poner en la pestaña de pruebas y pisar lo que haya en el hueco del texto?)
+- [x] pintar superficie entre mejor y peor, en vez de dos líneas
+- [ ] sacar una barrita con herramientas para el plot como el anterior
+- [ ] arreglar parámetros el principio (poner un desplegable o algo). parámetros jugozos arriba en abstractproblemge
+- [ ] poner el número de repeticiones de un individuo por evaluación (porque los fantasmas son random)
+- [ ] cambiar la rejilla a más grande (tickmark) http://stackoverflow.com/questions/14054091/jfreechart-x-axis-scale
+- [ ] poner barra más arriba y más gorda, con el botón de cancelar cerca / hacer que se actualize la gráfica en tiempo real
