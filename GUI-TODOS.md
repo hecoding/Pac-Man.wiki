@@ -7,3 +7,5 @@
 - [ ] poner el número de repeticiones de un individuo por evaluación (porque los fantasmas son random)
 - [ ] cambiar la rejilla a más grande (tickmark) http://stackoverflow.com/questions/14054091/jfreechart-x-axis-scale
 - [ ] poner barra más arriba y más gorda, con el botón de cancelar cerca / hacer que se actualize la gráfica en tiempo real
+- [ ] quitar lo que están transparentes en la leyenda o hacer una sola que explique que es una diff
+- [ ] hacer densidad de puntos
