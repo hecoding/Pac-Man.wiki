@@ -6,6 +6,6 @@ Esta clase llamada `AlgObservable` se crea junto a su complementaria `AlgObserve
 Después modificamos la clase `GrammaticalEvolution` (`jeco.core.algorithm.moge`) para hacer uso de ello en la función `execute()`.
 
 ## GrammaticalEvolution (`jeco.core.algorithm.moge`)
-Para sacar gráficas de la evolución del fitness del algoritmo necesitábamos que éste fuera guardando estadísticas de la población según las iteraciones.
+Para sacar gráficas de la evolución del fitness del algoritmo necesitábamos que éste fuera guardando estadísticas de la población según las iteraciones. Esto se hace llamando a la función `collectStatistics()` que hemos creado dentro de esta clase.
 
-Modificado execute para recoger mejor, peor y media del fitness de la población, y añadido tres arraylists donde se guardan estos datos.
+Modificado execute para recoger mejor actual, mejor absoluto, peor y media del fitness de la población, y añadido cuatro arraylists donde se guardan estos datos.
