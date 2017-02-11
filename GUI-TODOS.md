@@ -1,5 +1,5 @@
 - [ ] autoplay
-- [ ] botón parar entrenamiento
+- [x] botón para parar entrenamiento
 - [ ] botón correr entrenado (sale al quitar el de parar. poner en la pestaña de pruebas y pisar lo que haya en el hueco del texto?)
 - [x] pintar superficie entre mejor y peor, en vez de dos líneas
 - [ ] sacar una barrita con herramientas para el plot como el anterior
