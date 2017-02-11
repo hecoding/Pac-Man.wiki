@@ -9,3 +9,4 @@
 - [ ] poner barra más arriba y más gorda, con el botón de cancelar cerca / hacer que se actualize la gráfica en tiempo real
 - [ ] quitar lo que están transparentes en la leyenda o hacer una sola que explique que es una diff
 - [ ] hacer densidad de puntos (imposible coger todas las poblaciones en cada iteración)
+- [ ] no vuelve a correr al darle a Run (antes tampoco iba, pero ahora tiene también el stop a false en Algorithm)
