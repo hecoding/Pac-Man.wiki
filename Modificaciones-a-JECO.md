@@ -9,3 +9,9 @@ Después modificamos la clase `GrammaticalEvolution` (`jeco.core.algorithm.moge`
 Para sacar gráficas de la evolución del fitness del algoritmo necesitábamos que éste fuera guardando estadísticas de la población según las iteraciones. Esto se hace llamando a la función `collectStatistics()` que hemos creado dentro de esta clase.
 
 Modificado execute para recoger mejor actual, mejor absoluto, peor y media del fitness de la población, y añadido cuatro arraylists donde se guardan estos datos.
+
+## GrammaticalEvolution (`jeco.core.algorithm.moge`)
+Modificada condición del bucle para que tuviera en cuenta la variable `stop` de su clase padre `Algorithm` y por tanto se pudiera parar la ejecución.
+
+## MasterWorkerThreads (`jeco.core.optimization.threads`)
+Añadida la función `stop()` para facilitar la parada de la ejecución del algoritmo ultihilo.
