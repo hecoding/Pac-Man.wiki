@@ -15,3 +15,4 @@
 - [ ] log no va
 - [ ] botón stop de tab program no va
 - [ ] enchufar parámetros de settings
+- [ ] gamepanel creandose en guiview retrasa la gui
