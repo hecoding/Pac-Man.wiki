@@ -14,3 +14,4 @@
 - [ ] tampoco vuelve a correr un draft de tab program
 - [ ] log no va
 - [ ] botón stop de tab program no va
+- [ ] enchufar parámetros de settings
