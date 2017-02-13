@@ -11,8 +11,9 @@
 - [ ] hacer un item en la leyenda que diga el diff
 - [ ] hacer densidad de puntos (imposible coger todas las poblaciones en cada iteración)
 - [ ] no vuelve a correr al darle a Run (antes tampoco iba, pero ahora tiene también el stop a false en Algorithm)
-- [ ] tampoco vuelve a correr un draft de tab program
+- [x] tampoco vuelve a correr un draft de tab program
 - [ ] log no va
 - [ ] botón stop de tab program no va
 - [ ] enchufar parámetros de settings
 - [x] gamepanel creandose en guiview retrasa la gui
+- [ ] meter pause/resume
