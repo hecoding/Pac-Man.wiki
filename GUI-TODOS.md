@@ -17,3 +17,4 @@
 - [ ] enchufar parámetros de settings
 - [x] gamepanel creandose en guiview retrasa la gui
 - [ ] meter pause/resume
+- [ ] quitar constructor antiguo pacmangrammaticalevolution
