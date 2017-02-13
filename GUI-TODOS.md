@@ -18,3 +18,5 @@
 - [x] gamepanel creandose en guiview retrasa la gui
 - [ ] meter pause/resume
 - [ ] quitar constructor antiguo pacmangrammaticalevolution
+la gui no se entera
+quitar todas las ocurrencias de program worker en center panel y parecidos
