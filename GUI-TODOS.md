@@ -19,4 +19,4 @@
 - [ ] meter pause/resume
 - [ ] quitar constructor antiguo pacmangrammaticalevolution o arreglar para que llame al otro
 - [x] la gui no se entera
-- [ ] quitar todas las ocurrencias de program worker en center panel y parecidos
+- [x] quitar todas las ocurrencias de program worker en center panel y parecidos
