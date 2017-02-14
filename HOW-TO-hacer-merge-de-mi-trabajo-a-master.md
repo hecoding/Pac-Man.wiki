@@ -2,7 +2,7 @@
 
 La variable `turama` es el nombre de tu rama.  
 
-Actualizar tu rama remota
+Actualizar tu rama a github (el repo remoto) para que nos enteremos de los cambios
 ```bash
 git push
 ```
