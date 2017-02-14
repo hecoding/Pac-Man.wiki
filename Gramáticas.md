@@ -27,7 +27,7 @@ Un `statement` es o una función que devuelve un movimiento o un if.
 ```ebnf
 <grammar> ::= <selection-statement>
 <selection-statement> ::= if( <condition> ){ <statement> }
-                        | if( <condition> ){ <statement> } else { <statement> }
+                        | if( <condition> ){ <statement> } else{ <statement> }
 <statement> ::= <terminal-func>
               | <selection-statement>
 <terminal-func> ::= todas las funciones de la API que devuelven MOVE
