@@ -58,6 +58,28 @@ Un `statement` es o una función que devuelve un movimiento o un if.
 * Quitamos el not en los operadores?
 * Quitamos `<boolean-func> <boolean-operator> <boolean-func>`?
 
+##### Funciones de la API antes mencionadas
+funciones de la API que devuelven MOVE
+```
+
+
+```
+funciones de la API que devuelven booleano
+```
+
+```
+todas las funciones de la API que devuelven número
+```
+
+```
+funciones que devuelven `Ghost`
+```
+```
+funciones que devuelven array (de enteros o de `MOVE`)
+```
+
+```
+
 ##### Referencias
 https://cs.wmich.edu/~gupta/teaching/cs4850/sumII06/The%20syntax%20of%20C%20in%20Backus-Naur%20form.htm  
 https://www.cs.uaf.edu/2013/spring/cs331/lectures/lec-2013_01_30-bnf.html  
