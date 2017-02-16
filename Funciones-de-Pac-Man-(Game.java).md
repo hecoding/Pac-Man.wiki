@@ -10,7 +10,7 @@
 * getNextMoveTowardsTarget(int, int, MOVE, DM)
 * getNextMoveAwayFromTarget(int, int, MOVE, DM)
 
-##bolean
+##boolean
 * wasPacManEaten()
 * wasGhostEaten(GHOST)
 * wasPillEaten()
