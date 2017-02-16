@@ -1,3 +1,4 @@
+Lista de funciones de Game.java. Cuidado con no usarlas tal cual en la gramática, obviamente muchas no tienen sentido en ella.
 ##MOVE
 * getPacmanLastMoveMade()
 * getGhostLastMoveMade(GHOST)
