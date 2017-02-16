@@ -57,7 +57,6 @@
 * getManhattanDistance(int, int)
 * getClosestNodeIndexFromNodeIndex(int, int[], DM)
 * getFarthestNodeIndexFromNodeIndex(int, int[], DM)
-* getApproximateShortestPathDistance(int, int, MOVE)
 * getShortestPathDistance(int, int, MOVE)
 
 ##double
