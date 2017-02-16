@@ -61,6 +61,6 @@
 * getShortestPathDistance(int, int, MOVE)
 
 ##double
-getEuclideanDistance(int, int)
-getDistance(int, int, DM)
-getDistance(int, int, MOVE, DM)
+* getEuclideanDistance(int, int)
+* getDistance(int, int, DM)
+* getDistance(int, int, MOVE, DM)
