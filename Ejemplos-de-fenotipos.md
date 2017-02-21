@@ -1,14 +1,32 @@
-#1. Ejemplos de fenotipos
+#1. Ejemplos fase 1
+
+##1. Ejemplos de fenotipos
 
 | Fenotipo         |    Puntos |                     Commit |
 |:---------------- |----------:|---------------------------:|
 | C?P?PCH          |      6580 |   [94a94e0](goo.gl/R7QXYq) |
 | ?B?PC?BHCHC      |      9000 |   [94a94e0](goo.gl/R7QXYq) |
 
-***
-
-#2. Bugs descubiertos por la IA
+##2. Bugs descubiertos por la IA
 
 | Nombre           | Fenotipo         |    Puntos |                     Commit |
 |:---------------- |:---------------- |----------:|---------------------------:|
 | RevEx            | E?PH             |      3000 |   [7b897cf](goo.gl/ukIObH) |
+
+
+***
+
+#2. Ejemplos fase 2
+
+##1. Serial killer:
+
+El algoritmo aprovecha el multiplicador por comerse fantasmas, alcanzando puntuaciones altas (11000 puntos) muy rápidamente. Para ello, espera en una intersección a que se le acerquen los fantasmas.
+
+```
+if( getDistanceToClosestNonEdibleGhost >= 4 ){
+    getDirectionTowardsClosestEdibleGhost
+}
+else{
+    getDirectionAwayFromClosestNonEdibleGhost
+}
+```
