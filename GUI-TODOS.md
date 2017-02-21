@@ -17,6 +17,6 @@
 - [x] enchufar parámetros de settings
 - [x] gamepanel creandose en guiview retrasa la gui
 - [ ] meter pause/resume
-- [ ] quitar constructor antiguo pacmangrammaticalevolution o arreglar para que llame al otro
+- [x] quitar constructor antiguo pacmangrammaticalevolution o arreglar para que llame al otro
 - [x] la gui no se entera
 - [x] quitar todas las ocurrencias de program worker en center panel y parecidos
