@@ -32,10 +32,11 @@ Un `statement` es o una función que devuelve un movimiento o un if.
               | <selection-statement>
 <terminal-func> ::= todas las funciones de la API que devuelven MOVE
 <condition> ::= <boolean-func>
-              | !<boolean-func>
               | <boolean-func> <boolean-operator> <boolean-func>
               | <number-func> <number-operator> <number>
-<boolean-func> ::= todas las funciones de la API que devuelven booleano
+<boolean-func> ::= <boolean-api>
+                 | !<boolean-api>
+<boolean-api> ::= todas las funciones de la API que devuelven booleano
 <boolean-operator> ::= &&
                      | ||
 <number-func> ::= todas las funciones de la API que devuelven número (int o double)
