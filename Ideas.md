@@ -1,6 +1,7 @@
 # Gramática
-hacer que gane
-Conseguir que gane
+
+# Parser
+Meter el árbol parseado en una tabla hash, con clave su derivación (que es un string).
 
 # Pac-Man
 
