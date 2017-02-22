@@ -31,3 +31,14 @@ else{
 }
 ```
 ![Serial Killer Fitness](http://i.imgur.com/BBwQWf5.png)
+
+# Nmobre por definir
+Con controlador `AggressiveGhosts`
+```
+if( getDistanceToClosestNonEdibleGhost <= 20 ){ 
+	getDirectionTowardsClosestPowerPill
+ }
+ else{ 
+	getDirectionTowardsClosestPill
+ }
+```
