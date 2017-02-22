@@ -20,6 +20,8 @@
 
 ##1. Serial killer:
 
+![serial killer](https://j.gifs.com/NxRpLL.gif)
+
 El algoritmo aprovecha el multiplicador por comerse fantasmas, alcanzando puntuaciones altas (11000 puntos) muy rápidamente. Para ello, espera en una intersección a que se le acerquen los fantasmas.
 
 ```
