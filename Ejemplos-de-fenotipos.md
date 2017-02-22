@@ -30,3 +30,4 @@ else{
     getDirectionAwayFromClosestNonEdibleGhost
 }
 ```
+![Serial Killer Fitness](http://i.imgur.com/BBwQWf5.png)
