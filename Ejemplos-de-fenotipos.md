@@ -42,4 +42,4 @@ if( getDistanceToClosestNonEdibleGhost <= 20 ){
 	getDirectionTowardsClosestPill
  }
 ```
-![AggressiveRekt](http://i.mgur.com/ZXLmoIL.png)
+![AggressiveRekt](http://i.imgur.com/ZXLmoIL.png)
