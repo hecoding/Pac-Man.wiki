@@ -14,13 +14,15 @@
 | RevEx            | E?PH             |      3000 |   [7b897cf](goo.gl/ukIObH) |
 
 
+![RevEx](https://j.gifs.com/DRAPQY.gif)
+
 ***
 
 #2. Ejemplos fase 2
 
-##1. Serial killer:
+##1. Serial Killer:
 
-![serial killer](https://j.gifs.com/NxRpLL.gif)
+![Serial Killer](https://j.gifs.com/NxRpLL.gif)
 
 El algoritmo aprovecha el multiplicador por comerse fantasmas, alcanzando puntuaciones altas (11000 puntos) muy rápidamente. Para ello, espera en una intersección a que se le acerquen los fantasmas.
 
