@@ -32,7 +32,7 @@ else{
 ```
 ![Serial Killer Fitness](http://i.imgur.com/BBwQWf5.png)
 
-# Nmobre por definir
+# AggressiveRekt
 Con controlador `AggressiveGhosts`
 ```
 if( getDistanceToClosestNonEdibleGhost <= 20 ){ 
