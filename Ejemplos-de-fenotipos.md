@@ -47,19 +47,3 @@ if( getDistanceToClosestNonEdibleGhost <= 20 ){
  }
 ```
 ![AggressiveRekt](http://i.imgur.com/ZXLmoIL.png)
-
-## 3. Vado (BNF Alto nivel)
-Fitness: 11900
-Average Points: 88100.0
-```
-if( getDistanceToClosestEdibleGhost != getDistanceToClosestEdibleGhost ){ 
-	if( getDistanceToClosestNonEdibleGhost < 20 ){ 
-		huir
-	 }
-	 else{ 
-		farmear
-	 }
- }
- else{ 
-	farmear
- }
