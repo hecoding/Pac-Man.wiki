@@ -1,44 +1,42 @@
-#Devuelven acciones (Movimientos):  
+###MOVE
+```
+moveUp
+moveDown
+moveLeft
+moveRight
+moveNeutral
+getDirectionTowardsClosestPill
+getDirectionTowardsClosestPowerPill
+getDirectionAwayFromClosestNonEdibleGhost
+getDirectionTowardsClosestEdibleGhost
+```
+### int
+```
+getDistanceToClosestNonEdibleGhost
+getDistanceToClosestNonEdibleGhost con 4 direcciones
+getDistanceToClosestEdibleGhost con 4 direcciones
+getNumberOfActivePowerPills
+getDistToClosestPill
+getDistToClosestPill con 4 direcciones
+getDistToClosestPowerPill
+getDistToClosestPowerPill con 4 direcciones
+getClosestJunctionExitsNumber con 4 direcciones
+getDistanceToClosestJunction con 4 direcciones
+getClosestNonEdibleGhostDistanceToClosestJunction con 4 direcciones
+getClosestEdibleGhostDistanceToClosestJunction con 4 direcciones
+getGeometricMeanDistanceToNonEdibleGhosts
+getGeometricMeanDistanceToEdibleGhosts
+```
+###boolean
+```
+isJunction
+```
+### Pendientes de discusión
+```
+isDirectionTakeable
+```
 
-##1. Los cuatro movimientos base y el neutral:
-- moveUp  
-- moveDown  
-- moveLeft  
-- moveRight  
-- moveNeutral  
-  
-##2. Otras acciones útiles:  
-- getDirectionTowardsClosestPill  
-- getDirectionTowardsClosestPowerPill  
-- getDirectionAwayFromClosestNonEdibleGhost  
-- getDirectionTowardsClosestEdibleGhost  
-  
-  
-#Devuelven enteros:  
-- getDistanceToClosestNonEdibleGhost
-- getDistanceToClosestNonEdibleGhost con 4 direcciones
-- getDistanceToClosestEdibleGhost con 4 direcciones
-- getNumberOfActivePowerPills
-- getDistToClosestPill
-- getDistToClosestPill con 4 direcciones
-- getDistToClosestPowerPill
-- getDistToClosestPowerPill con 4 direcciones
-- getClosestJunctionExitsNumber con 4 direcciones
-- getDistanceToClosestJunction con 4 direcciones
-- getClosestNonEdibleGhostDistanceToClosestJunction con 4 direcciones
-- getClosestEdibleGhostDistanceToClosestJunction con 4 direcciones
-- getGeometricMeanDistanceToNonEdibleGhosts
-- getGeometricMeanDistanceToEdibleGhosts
-  
-  
-#Devuelven bool:  
-- isJunction  
-  
-  
-##Faltan, por diversos temas a discutir:  
-- isDirectionTakeable
-
-***
+------
 
 ##Listado completo de funciones de Game, usadas o no
 
@@ -56,7 +54,6 @@ getNextMoveTowardsTarget(int, int, MOVE, DM)
 getNextMoveAwayFromTarget(int, int, MOVE, DM)
 ```
 ###boolean
-
 ```
 wasPacManEaten()
 wasGhostEaten(GHOST)
