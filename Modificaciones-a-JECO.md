@@ -20,4 +20,10 @@ Modificado execute para recoger mejor actual, mejor absoluto, peor y media del f
 Modificada condición del bucle para que tuviera en cuenta la variable `stop` de su clase padre `Algorithm` y por tanto se pudiera parar la ejecución.
 
 ## MasterWorkerThreads (`jeco.core.optimization.threads`)
-Añadida la función `stop()` para facilitar la parada de la ejecución del algoritmo ultihilo.
+Añadida la función `stop()` para facilitar la parada de la ejecución del algoritmo multihilo.
+
+## GrammaticalEvolution (`jeco.core.algorithm.moge`)
+La forma de sustituir los hijos y los padres no nos gustaba así que hemos añadido una élite.
+
+## AbstractProblemGE (`jeco.core.algorithm.moge`)
+Si no se puede derivar un fenotipo no es una solución válida y se le asigna `Double.POSITIVE_INFINITY` como fitness. Esto dependiendo del fitness puede ser lo contrario o no tener sentido, por eso lo hemos hecho genérico y pregunta al fitness por el peor valor.
