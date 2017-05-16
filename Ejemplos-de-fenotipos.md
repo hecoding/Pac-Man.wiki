@@ -1,13 +1,13 @@
-#1. Ejemplos fase 1
+# 1. Ejemplos fase 1
 
-##1. Ejemplos de fenotipos
+## 1. Ejemplos de fenotipos
 
 | Fenotipo         |    Puntos |                     Commit |
 |:---------------- |----------:|---------------------------:|
 | C?P?PCH          |      6580 |   [94a94e0](goo.gl/R7QXYq) |
 | ?B?PC?BHCHC      |      9000 |   [94a94e0](goo.gl/R7QXYq) |
 
-##2. Bugs descubiertos por la IA
+## 2. Bugs descubiertos por la IA
 
 | Nombre           | Fenotipo         |    Puntos |                     Commit |
 |:---------------- |:---------------- |----------:|---------------------------:|
@@ -18,9 +18,9 @@
 
 ***
 
-#2. Ejemplos fase 2
+# 2. Ejemplos fase 2
 
-##1. Serial Killer:
+## 1. Serial Killer:
 
 ![Serial Killer](https://j.gifs.com/NxRpLL.gif)
 
